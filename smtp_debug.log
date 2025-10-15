@@ -1,0 +1,240 @@
+2: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP ffacd0b85a97d-39efa493124sm11607551f8f.68 - gsmtp
+
+1: CLIENT -> SERVER: EHLO localhost
+
+2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [82.167.71.67]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+1: CLIENT -> SERVER: STARTTLS
+
+2: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+1: CLIENT -> SERVER: EHLO localhost
+
+2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [82.167.71.67]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+1: CLIENT -> SERVER: AUTH LOGIN
+
+2: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+1: CLIENT -> SERVER: [credentials hidden]
+2: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+1: CLIENT -> SERVER: [credentials hidden]
+2: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+1: CLIENT -> SERVER: MAIL FROM:<>
+
+2: SERVER -> CLIENT: 250 2.1.0 OK ffacd0b85a97d-39efa493124sm11607551f8f.68 - gsmtp
+
+1: CLIENT -> SERVER: RCPT TO:<appdevtech22@gmail.com>
+
+2: SERVER -> CLIENT: 250 2.1.5 OK ffacd0b85a97d-39efa493124sm11607551f8f.68 - gsmtp
+
+1: CLIENT -> SERVER: DATA
+
+2: SERVER -> CLIENT: 354 Go ahead ffacd0b85a97d-39efa493124sm11607551f8f.68 - gsmtp
+
+1: CLIENT -> SERVER: Date: Mon, 21 Apr 2025 10:51:43 +0000
+
+1: CLIENT -> SERVER: To: appdevtech22@gmail.com
+
+1: CLIENT -> SERVER: From: 
+
+1: CLIENT -> SERVER: Subject: Test Email from PHPMailer
+
+1: CLIENT -> SERVER: Message-ID: <pEmTn2G0ZShZPiwTESORflTX9WtB57sZLJ4mldjQU@localhost>
+
+1: CLIENT -> SERVER: X-Mailer: PHPMailer 6.9.3 (https://github.com/PHPMailer/PHPMailer)
+
+1: CLIENT -> SERVER: MIME-Version: 1.0
+
+1: CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+1: CLIENT -> SERVER: 
+
+1: CLIENT -> SERVER: <h1>This is a test email!</h1><p>If you see this, SMTP is working!</p>
+
+1: CLIENT -> SERVER: 
+
+1: CLIENT -> SERVER: .
+
+2: SERVER -> CLIENT: 250 2.0.0 OK  1745232705 ffacd0b85a97d-39efa493124sm11607551f8f.68 - gsmtp
+
+1: CLIENT -> SERVER: QUIT
+
+2: SERVER -> CLIENT: 221 2.0.0 closing connection ffacd0b85a97d-39efa493124sm11607551f8f.68 - gsmtp
+
+2: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 5b1f17b1804b1-4406d5a9eb8sm129783475e9.4 - gsmtp
+
+1: CLIENT -> SERVER: EHLO localhost
+
+2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [82.167.71.67]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+1: CLIENT -> SERVER: STARTTLS
+
+2: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+1: CLIENT -> SERVER: EHLO localhost
+
+2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [82.167.71.67]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+1: CLIENT -> SERVER: AUTH LOGIN
+
+2: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+1: CLIENT -> SERVER: [credentials hidden]
+2: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+1: CLIENT -> SERVER: [credentials hidden]
+2: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+1: CLIENT -> SERVER: MAIL FROM:<>
+
+2: SERVER -> CLIENT: 250 2.1.0 OK 5b1f17b1804b1-4406d5a9eb8sm129783475e9.4 - gsmtp
+
+1: CLIENT -> SERVER: RCPT TO:<shroogz.6801@gmail.com>
+
+2: SERVER -> CLIENT: 250 2.1.5 OK 5b1f17b1804b1-4406d5a9eb8sm129783475e9.4 - gsmtp
+
+1: CLIENT -> SERVER: DATA
+
+2: SERVER -> CLIENT: 354 Go ahead 5b1f17b1804b1-4406d5a9eb8sm129783475e9.4 - gsmtp
+
+1: CLIENT -> SERVER: Date: Mon, 21 Apr 2025 10:52:46 +0000
+
+1: CLIENT -> SERVER: To: shroogz.6801@gmail.com
+
+1: CLIENT -> SERVER: From: 
+
+1: CLIENT -> SERVER: Subject: Test Email from PHPMailer
+
+1: CLIENT -> SERVER: Message-ID: <LveIJZLNtKGQqpYsxooKPb3eLnpFOrXPDW0EJeYwog@localhost>
+
+1: CLIENT -> SERVER: X-Mailer: PHPMailer 6.9.3 (https://github.com/PHPMailer/PHPMailer)
+
+1: CLIENT -> SERVER: MIME-Version: 1.0
+
+1: CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+1: CLIENT -> SERVER: 
+
+1: CLIENT -> SERVER: <h1>This is a test email!</h1><p>If you see this, SMTP is working!</p>
+
+1: CLIENT -> SERVER: 
+
+1: CLIENT -> SERVER: .
+
+2: SERVER -> CLIENT: 250 2.0.0 OK  1745232767 5b1f17b1804b1-4406d5a9eb8sm129783475e9.4 - gsmtp
+
+1: CLIENT -> SERVER: QUIT
+
+2: SERVER -> CLIENT: 221 2.0.0 closing connection 5b1f17b1804b1-4406d5a9eb8sm129783475e9.4 - gsmtp
+
+2: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP ffacd0b85a97d-39efa4a4f38sm11681141f8f.97 - gsmtp
+
+1: CLIENT -> SERVER: EHLO localhost
+
+2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [82.167.71.67]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+1: CLIENT -> SERVER: STARTTLS
+
+2: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+1: CLIENT -> SERVER: EHLO localhost
+
+2: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [82.167.71.67]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+1: CLIENT -> SERVER: AUTH LOGIN
+
+2: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+1: CLIENT -> SERVER: [credentials hidden]
+2: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+1: CLIENT -> SERVER: [credentials hidden]
+2: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+1: CLIENT -> SERVER: MAIL FROM:<>
+
+2: SERVER -> CLIENT: 250 2.1.0 OK ffacd0b85a97d-39efa4a4f38sm11681141f8f.97 - gsmtp
+
+1: CLIENT -> SERVER: RCPT TO:<shroogz.6801@gmail.com>
+
+2: SERVER -> CLIENT: 250 2.1.5 OK ffacd0b85a97d-39efa4a4f38sm11681141f8f.97 - gsmtp
+
+1: CLIENT -> SERVER: DATA
+
+2: SERVER -> CLIENT: 354 Go ahead ffacd0b85a97d-39efa4a4f38sm11681141f8f.97 - gsmtp
+
+1: CLIENT -> SERVER: Date: Mon, 21 Apr 2025 10:52:58 +0000
+
+1: CLIENT -> SERVER: To: shroogz.6801@gmail.com
+
+1: CLIENT -> SERVER: From: 
+
+1: CLIENT -> SERVER: Subject: Test Email from PHPMailer
+
+1: CLIENT -> SERVER: Message-ID: <bJZcaiaFp9rObFmyWoRXm3tskhRSJQPgbTA094YRHLk@localhost>
+
+1: CLIENT -> SERVER: X-Mailer: PHPMailer 6.9.3 (https://github.com/PHPMailer/PHPMailer)
+
+1: CLIENT -> SERVER: MIME-Version: 1.0
+
+1: CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+1: CLIENT -> SERVER: 
+
+1: CLIENT -> SERVER: <h1>This is a test email!</h1><p>If you see this, SMTP is working!</p>
+
+1: CLIENT -> SERVER: 
+
+1: CLIENT -> SERVER: .
+
+2: SERVER -> CLIENT: 250 2.0.0 OK  1745232779 ffacd0b85a97d-39efa4a4f38sm11681141f8f.97 - gsmtp
+
+1: CLIENT -> SERVER: QUIT
+
+2: SERVER -> CLIENT: 221 2.0.0 closing connection ffacd0b85a97d-39efa4a4f38sm11681141f8f.97 - gsmtp
+
